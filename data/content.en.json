@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Programmer Machengdong",
+    "description": "Programmer Machengdong. Work, content, and contact. Bilingual (ZH/EN).",
+    "ogTitle": "Programmer Machengdong",
+    "ogDescription": "Programmer Machengdong. Work, content, and contact. Bilingual (ZH/EN)."
+  },
+  "brand": {
+    "name": "Personal Site"
+  },
+  "hero": {
+    "title": "Programmer Machengdong",
+    "tags": ["Programmer", "Indie Developer", "PHP", "Golang", "E-commerce", "Mini Program", "uni-app"],
+    "ctaNext": "Scroll to continue",
+    "ctaProduct": "View work",
+    "scrollHint": "Use wheel / swipe down to go next",
+    "navWork": "Work",
+    "navContact": "Contact"
+  },
+  "work": {
+    "title": "Work & Products",
+    "desc": "Less distraction, more signal: products, tools, and content.",
+    "productTitle": "New Era Store",
+    "productDesc": "Focused, stylish, innovative, continuously updated — built for real needs.",
+    "contentTitle": "Content",
+    "contentDesc": "Sharing AI, development, productivity tools, and product thinking — documenting project practice.",
+    "stackTitle": "WeChat Mini Program",
+    "stackText": "A fast, efficient, predictable, extensible, and low-cost way to build.",
+    "next": "Next",
+    "prev": "Previous"
+  },
+  "motto": {
+    "line1": "Ten years honing a sword",
+    "line2": "Stay true to the original aspiration",
+    "line3": "Move forward with optimism"
+  },
+  "contact": {
+    "title": "Contact Me",
+    "desc": "Scan to add WeChat or follow the official account. No sensitive information is shown for compliance.",
+    "wxCardLabel": "WeChat Card",
+    "mpCardLabel": "Official Account",
+    "footerTitle": "Personal Site",
+    "footerSub": "Clean / Modern / Extensible"
+  },
+  "ui": {
+    "langToggle": "中文 / EN",
+    "toTop": "Top"
+  }
+}

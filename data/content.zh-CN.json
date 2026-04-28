@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "程序员麻城东",
+    "description": "程序员麻城东｜产品与内容｜联系与合作｜支持中英文。",
+    "ogTitle": "程序员麻城东",
+    "ogDescription": "程序员麻城东｜产品与内容｜联系与合作｜支持中英文。"
+  },
+  "brand": {
+    "name": "个人站点"
+  },
+  "hero": {
+    "title": "程序员麻城东",
+    "tags": ["程序员", "独立开发者", "PHP", "Golang", "商城", "小程序", "uniapp"],
+    "ctaNext": "下滑继续",
+    "ctaProduct": "查看产品",
+    "scrollHint": "滚轮 / 触摸下滑进入下一页",
+    "navWork": "作品",
+    "navContact": "联系"
+  },
+  "work": {
+    "title": "产品与作品",
+    "desc": "",
+    "productTitle": "新时代商城",
+    "productDesc": "专注、时尚、创新、持续更新，为真实需求而努力。",
+    "contentTitle": "内容创作",
+    "contentDesc": "分享AI、开发、效率工具、产品思考，记录项目实践。",
+    "stackTitle": "微信小程序",
+    "stackText": "快捷、高效、可预测、可扩展、低成本的开发方式。",
+    "next": "下一页",
+    "prev": "上一页"
+  },
+  "motto": {
+    "line1": "十年磨一剑",
+    "line2": "不忘初心",
+    "line3": "乐观前行"
+  },
+  "contact": {
+    "title": "联系我",
+    "desc": "扫码添加微信，或关注公众号获取更新。本站不展示敏感信息，便于备案与长期维护。",
+    "wxCardLabel": "微信名片",
+    "mpCardLabel": "公众号",
+    "footerTitle": "个人站点",
+    "footerSub": "简洁 / 现代 / 可扩展"
+  },
+  "ui": {
+    "langToggle": "中文 / EN",
+    "toTop": "Top"
+  }
+}
